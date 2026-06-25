@@ -1,0 +1,225 @@
+<!DOCTYPE html>
+<html lang="uk">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Політика конфіденційності — Truth or Dare</title>
+  <meta name="description" content="Політика конфіденційності застосунку Truth or Dare від Canrise." />
+  <style>
+    :root { --ink:#1a1a1a; --muted:#5b5b5b; --line:#e6e6e6; --accent:#d6336c; --bg:#ffffff; }
+    @media (prefers-color-scheme: dark) {
+      :root { --ink:#ececec; --muted:#9a9a9a; --line:#2a2a2a; --accent:#ff6fa3; --bg:#141414; }
+    }
+    * { box-sizing: border-box; }
+    body {
+      margin: 0; background: var(--bg); color: var(--ink);
+      font: 16px/1.65 -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
+    }
+    .wrap { max-width: 800px; margin: 0 auto; padding: 40px 22px 80px; }
+    header { border-bottom: 1px solid var(--line); padding-bottom: 18px; margin-bottom: 28px; }
+    .lang { font-size: 14px; color: var(--muted); }
+    .lang a { color: var(--accent); text-decoration: none; }
+    h1 { font-size: 30px; line-height: 1.2; margin: 12px 0 6px; }
+    h2 { font-size: 20px; margin: 34px 0 10px; }
+    h3 { font-size: 16px; margin: 22px 0 6px; }
+    .updated { color: var(--muted); font-size: 14px; }
+    p, li { color: var(--ink); }
+    a { color: var(--accent); }
+    table { border-collapse: collapse; width: 100%; margin: 14px 0; font-size: 14.5px; }
+    th, td { border: 1px solid var(--line); padding: 9px 11px; text-align: left; vertical-align: top; }
+    th { background: rgba(127,127,127,0.08); }
+    code { background: rgba(127,127,127,0.12); padding: 1px 6px; border-radius: 5px; font-size: 13.5px; }
+    .note { color: var(--muted); font-size: 14px; }
+    footer { margin-top: 48px; border-top: 1px solid var(--line); padding-top: 16px; color: var(--muted); font-size: 14px; }
+  </style>
+</head>
+<body>
+  <div class="wrap">
+    <header>
+      <div class="lang"><a href="./index.html">English</a> · Українська</div>
+      <h1>Політика конфіденційності — Truth or Dare</h1>
+      <div class="updated">Останнє оновлення: 23 червня 2026</div>
+    </header>
+
+    <p>
+      Ця Політика конфіденційності пояснює, як мобільний застосунок <strong>Truth or Dare</strong>
+      (також «Bob's Truth or Dare», пакет <code>com.canrise.truthordare</code>, «Застосунок», «ми»)
+      поводиться з інформацією під час використання. Розробник — <strong>Mykyta Simonov (Canrise)</strong>.
+      Користуючись Застосунком, ви погоджуєтеся з цією Політикою.
+    </p>
+    <p class="note">
+      Застосунок призначений лише для дорослих (18+). Це вечіркова гра, вона не спрямована на дітей.
+    </p>
+
+    <h2>1. Коротко</h2>
+    <ul>
+      <li>Для гри <strong>не потрібен</strong> акаунт, ім'я, email чи логін.</li>
+      <li>Гравці, власні питання й налаштування зберігаються <strong>лише на вашому пристрої</strong>.</li>
+      <li>Ми показуємо рекламу через <strong>Google AdMob</strong>, який може збирати рекламний ідентифікатор пристрою.</li>
+      <li>Якщо ви ввімкнете сповіщення, ми зберігаємо <strong>push-токен</strong> (ідентифікатор пристрою) та мову застосунку, щоб надсилати новини.</li>
+      <li>Покупки (преміум) обробляють <strong>Apple / Google</strong> та керуються через <strong>RevenueCat</strong>.</li>
+      <li>Ми не продаємо ваші персональні дані.</li>
+    </ul>
+
+    <h2>2. Яку інформацію ми збираємо</h2>
+
+    <h3>2.1 Дані, що зберігаються лише на пристрої</h3>
+    <p>
+      Імена гравців, власні питання, чорний список, мова, тема та інші налаштування зберігаються
+      локально на вашому пристрої й не передаються нам.
+    </p>
+
+    <h3>2.2 Дані, що автоматично збираються сторонніми SDK</h3>
+    <ul>
+      <li><strong>Рекламний ідентифікатор і дані реклами</strong> — під час показу реклами Google AdMob
+        може обробляти рекламний ID пристрою (IDFA на iOS, Advertising ID на Android), IP-адресу,
+        загальну інформацію про пристрій та взаємодію з рекламою.</li>
+      <li><strong>Технічні дані</strong> — приблизний регіон за IP і тип пристрою, що використовуються
+        рекламними та інфраструктурними провайдерами для надання й захисту їхніх послуг.</li>
+    </ul>
+
+    <h3>2.3 Токен push-сповіщень</h3>
+    <p>
+      Якщо ви надасте дозвіл на сповіщення, ми створюємо <strong>Expo push-токен</strong> і зберігаємо в
+      нашій базі (Google Firebase Firestore): токен, платформу (iOS/Android) та мову застосунку. Це
+      використовується лише для надсилання сповіщень про застосунок (оновлення, нові релізи, знижки).
+      Токен не ідентифікує вас особисто.
+    </p>
+
+    <h3>2.4 Покупки</h3>
+    <p>
+      Якщо ви купуєте преміум, транзакцію обробляє App Store або Google Play. Для перевірки та керування
+      доступом ми використовуємо <strong>RevenueCat</strong>, який обробляє випадково згенерований
+      ідентифікатор користувача та дані про покупку/чек. Ми не отримуємо дані вашої платіжної картки.
+    </p>
+
+    <h2>3. Як ми використовуємо інформацію</h2>
+    <ul>
+      <li>Щоб надавати й запускати гру.</li>
+      <li>Щоб показувати рекламу й підтримувати Застосунок.</li>
+      <li>Щоб надсилати сповіщення про оновлення, нові застосунки та пропозиції (лише за згодою).</li>
+      <li>Щоб обробляти й відновлювати покупки.</li>
+      <li>Щоб забезпечувати безпеку й запобігати зловживанням.</li>
+    </ul>
+
+    <h2>4. Сторонні сервіси</h2>
+    <p>Застосунок використовує таких провайдерів, кожен діє за власною політикою конфіденційності:</p>
+    <table>
+      <thead>
+        <tr><th>Провайдер</th><th>Призначення</th><th>Політика</th></tr>
+      </thead>
+      <tbody>
+        <tr>
+          <td>Google AdMob</td>
+          <td>Реклама (банери, reward-реклама)</td>
+          <td><a href="https://policies.google.com/privacy" target="_blank" rel="noopener">policies.google.com/privacy</a> ·
+              <a href="https://policies.google.com/technologies/partner-sites" target="_blank" rel="noopener">partner policy</a></td>
+        </tr>
+        <tr>
+          <td>Google Firebase (Firestore)</td>
+          <td>Доставка контенту, зберігання push-токена</td>
+          <td><a href="https://firebase.google.com/support/privacy" target="_blank" rel="noopener">firebase.google.com/support/privacy</a></td>
+        </tr>
+        <tr>
+          <td>Expo</td>
+          <td>Доставка push-сповіщень</td>
+          <td><a href="https://expo.dev/privacy" target="_blank" rel="noopener">expo.dev/privacy</a></td>
+        </tr>
+        <tr>
+          <td>RevenueCat</td>
+          <td>Керування покупками / підписками</td>
+          <td><a href="https://www.revenuecat.com/privacy" target="_blank" rel="noopener">revenuecat.com/privacy</a></td>
+        </tr>
+        <tr>
+          <td>Apple App Store / Google Play</td>
+          <td>Розповсюдження застосунку та платежі</td>
+          <td><a href="https://www.apple.com/legal/privacy/" target="_blank" rel="noopener">Apple</a> ·
+              <a href="https://policies.google.com/privacy" target="_blank" rel="noopener">Google</a></td>
+        </tr>
+      </tbody>
+    </table>
+
+    <h2>5. Реклама та ваш вибір</h2>
+    <p>
+      Реклама може бути <strong>персоналізованою</strong> або <strong>неперсоналізованою</strong> залежно
+      від вашої згоди та регіону. У Європейській економічній зоні, Великій Британії та Швейцарії ми (через
+      інструменти згоди Google) запитуємо ваш вибір перед показом персоналізованої реклами.
+    </p>
+    <ul>
+      <li><strong>iOS</strong> — керування відстеженням через запит App Tracking Transparency та в
+        <em>Налаштування → Конфіденційність і безпека → Відстеження</em>.</li>
+      <li><strong>Android</strong> — скинути або видалити Advertising ID можна в
+        <em>Налаштування → Google → Реклама</em>.</li>
+      <li>Докладніше або відмова від персоналізованої реклами Google:
+        <a href="https://adssettings.google.com" target="_blank" rel="noopener">adssettings.google.com</a>.</li>
+    </ul>
+
+    <h2>6. Push-сповіщення</h2>
+    <p>
+      Сповіщення опціональні. Ви можете будь-коли вимкнути їх у системних налаштуваннях пристрою, що
+      зупинить подальші повідомлення. Також можете попросити нас видалити збережений push-токен (див. Контакти).
+    </p>
+
+    <h2>7. Правові підстави (GDPR / ЄЕЗ, Велика Британія)</h2>
+    <ul>
+      <li><strong>Згода</strong> — персоналізована реклама та сповіщення.</li>
+      <li><strong>Законні інтереси</strong> — робота, захист і покращення Застосунку та показ
+        неперсоналізованої реклами.</li>
+      <li><strong>Виконання договору</strong> — обробка покупок, які ви здійснюєте.</li>
+    </ul>
+
+    <h2>8. Зберігання даних</h2>
+    <p>
+      Дані на пристрої зберігаються, доки ви їх не видалите чи не видалите Застосунок. Push-токени
+      зберігаються, доки ви не вимкнете сповіщення, не попросите видалення або токен не стане недійсним
+      (недійсні токени ми видаляємо автоматично). Сторонні провайдери зберігають дані за власними політиками.
+    </p>
+
+    <h2>9. Ваші права</h2>
+    <p>
+      Залежно від місця проживання (наприклад, за GDPR або каліфорнійським CCPA/CPRA) ви можете мати право
+      на доступ, виправлення, видалення чи обмеження обробки персональних даних, на заперечення проти
+      обробки, на перенесення даних та на відкликання згоди. Ми не продаємо й не «передаємо» персональні
+      дані для міжконтекстної поведінкової реклами в розумінні законодавства Каліфорнії. Щоб скористатися
+      будь-яким правом, зверніться до нас за контактами нижче.
+    </p>
+
+    <h2>10. Конфіденційність дітей</h2>
+    <p>
+      Застосунок призначений для дорослих (18+) і не спрямований на дітей. Ми свідомо не збираємо
+      персональні дані дітей. Якщо вважаєте, що дитина надала нам дані, зверніться до нас — ми їх видалимо.
+    </p>
+
+    <h2>11. Міжнародна передача</h2>
+    <p>
+      Наші провайдери можуть обробляти дані на серверах за межами вашої країни, зокрема у США. За потреби
+      така передача спирається на належні гарантії (наприклад, Стандартні договірні положення ЄС), які
+      впроваджують ці провайдери.
+    </p>
+
+    <h2>12. Безпека</h2>
+    <p>
+      Ми покладаємося на надійних провайдерів (Google, Apple, Expo, RevenueCat) і розумні заходи захисту
+      інформації. Жоден метод передачі чи зберігання не є на 100% безпечним.
+    </p>
+
+    <h2>13. Зміни до Політики</h2>
+    <p>
+      Ми можемо час від часу оновлювати цю Політику. Дата «Останнє оновлення» вгорі відображає актуальну
+      версію. Суттєві зміни буде відображено тут.
+    </p>
+
+    <h2>14. Контакти</h2>
+    <p>
+      Питання чи запити (зокрема видалення даних):<br />
+      <strong>Mykyta Simonov (Canrise)</strong><br />
+      Email: <a href="mailto:simon.dn12345@gmail.com">simon.dn12345@gmail.com</a>
+    </p>
+
+    <footer>
+      © 2026 Canrise. Truth or Dare. Ця сторінка є офіційною політикою конфіденційності застосунку
+      <code>com.canrise.truthordare</code>.
+    </footer>
+  </div>
+</body>
+</html>
